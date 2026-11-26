@@ -1,45 +1,25 @@
-# Ambientes Virtuais (Virtual Environments)
-.venv/
-venv/
-env/
+# segredos e configuração local
 .env
-
-# Cache e Binários (Cache and Binaries)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.pytest_cache/
-
-# Credenciais e Arquivos Sensíveis (Credentials and Sensitive Data)
+config.py
 credentials.json
-Credentials.json
 *credentials*.json
-client_secret*.json
 
-# Backups de Estado da Aplicação (State Manager Backups)
-backup_*.json
-*.bak
-*.tmp
-
-# Planilhas e Dados do Usuário (Excel Files and User Data)
+# dados: nunca versionar planilhas nem backups
 *.xlsx
 *.xls
 *.csv
-~$*.xlsx
-
-# Diretórios de Dados e Output (Data and Output Directories)
+backup_*.json
 saida/
-movimentacoes/
-contas/
-
-# Relatórios Gerados pelo Sistema (System Generated Reports)
 RELATORIO_*.txt
-relatorio_*.txt
-*.pdf
-*.log
 
-# IDEs e Ferramentas (IDEs and Tools)
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# editores
 .vscode/
 .idea/
-.DS_Store

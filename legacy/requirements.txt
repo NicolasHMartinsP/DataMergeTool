@@ -1,0 +1,4 @@
+openpyxl
+gspread
+google-auth
+rich
